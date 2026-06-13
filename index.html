@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoPanda — Buy & Sell Crypto Safely</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <meta name="description" content="CryptoPanda is a peer-to-peer exchange platform. Convert local currency into USDT and crypto instantly with zero platform fees.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=7">
+</head>
+<body>
+
+    <header id="site-header" class="site-header">
+        <nav class="nav-container">
+            <a href="/" class="nav-brand">
+                <img src="assets/images/logo.svg" alt="CryptoPanda" class="nav-logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="news.html" class="nav-link">News</a></li>
+                <li><a href="campaign.html" class="nav-link">Campaign</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://cryptopanda.app/" class="lang-selector" aria-label="日本語に切替">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M2 12h20"/>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/>
+                    </svg>
+                    JA
+                </a>
+                <a href="login.html" class="btn btn--primary">Log in</a>
+                <a href="signup.html" class="btn btn--primary">Sign up</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+        <div class="mobile-menu-panel">
+            <ul class="mobile-nav-links">
+                <li><a href="news.html">News</a></li>
+                <li><a href="campaign.html">Campaign</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <div class="mobile-nav-actions">
+                <a href="https://cryptopanda.app/" class="lang-selector" aria-label="日本語に切替">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M2 12h20"/>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/>
+                    </svg>
+                    JA
+                </a>
+                <a href="login.html" class="btn btn--primary">Log in</a>
+                <a href="signup.html" class="btn btn--primary">Sign up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero section -->
+    <main class="hero">
+        <!-- Floating triangle decorations -->
+        <div class="triangle-deco triangle-deco--top-left">
+            <img src="assets/images/triangle-green.webp" alt="" loading="eager">
+        </div>
+        <div class="triangle-deco triangle-deco--bottom-right">
+            <img src="assets/images/triangle-green.webp" alt="" loading="eager">
+        </div>
+        <div class="hero-inner">
+            <div class="hero-text">
+                <h1 class="hero-heading">Buy & Sell<br>Crypto <span class="hero-heading-green">(Safely)</span></h1>
+                <p class="hero-sub">
+                    Trade directly with real people — no middlemen, no surprises. Buy crypto with your local bank. Sell crypto for cash.
+                </p>
+                <div class="hero-ctas">
+                    <a href="login.html" class="hero-cta-login"><span>Log in</span></a>
+                    <a href="signup.html" class="hero-cta-signup"><span>Sign up</span></a>
+                </div>
+            </div>
+
+            <!-- Panda mascot video (chroma key) -->
+            <div class="hero-mascot-area">
+                <video autoplay loop muted playsinline disablepictureinpicture disableRemotePlayback x-webkit-airplay="deny" controlslist="nodownload nofullscreen noremoteplayback">
+                    <source src="assets/videos/Floatoutput-transparent.mov" type='video/mp4; codecs="hvc1"'>
+                    <source src="assets/videos/Floatoutput-transparent.webm?v=7" type="video/webm">
+                </video>
+            </div>
+        </div>
+
+        <!-- Ribbon — diagonal flowing wave with scrolling text -->
+        <div class="ribbon">
+            <svg viewBox="0 0 1440 280" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Single ribbon band -->
+                <path d="
+                    M -20 120
+                    C 200 70, 400 20, 600 60
+                    C 800 100, 900 180, 1100 140
+                    C 1300 100, 1400 40, 1460 30
+                    L 1460 100
+                    C 1400 110, 1300 170, 1100 210
+                    C 900 250, 800 170, 600 130
+                    C 400 90, 200 140, -20 190
+                    Z
+                " fill="rgba(0, 80, 35, 0.4)"/>
+                <!-- Top edge highlight -->
+                <path d="M -20 120 C 200 70, 400 20, 600 60 C 800 100, 900 180, 1100 140 C 1300 100, 1400 40, 1460 30" stroke="rgba(0, 180, 80, 0.18)" stroke-width="1.5" fill="none"/>
+                <!-- Bottom edge highlight -->
+                <path d="M -20 190 C 200 140, 400 90, 600 130 C 800 170, 900 250, 1100 210 C 1300 170, 1400 110, 1460 100" stroke="rgba(0, 180, 80, 0.08)" stroke-width="1" fill="none"/>
+
+                <!-- Center path for text to follow -->
+                <defs>
+                    <path id="ribbon-center" d="M -20 158 C 200 108, 400 58, 600 98 C 800 140, 900 218, 1100 178 C 1300 138, 1400 78, 1460 68"/>
+                </defs>
+
+                <!-- Scrolling text along the wave path -->
+                <text font-family="DM Sans, sans-serif" font-size="18" font-weight="500" fill="rgba(255,255,255,0.7)" letter-spacing="2" dominant-baseline="central">
+                    <textPath href="#ribbon-center" startOffset="0%">
+                        BSW-BNB LP (182.869% APR)&#160;&#160;&#160;&#160;&#160;&#160;GM-BNB LP (162.915% APR)&#160;&#160;&#160;&#160;&#160;&#160;AOG-BUSD LP (150.437% APR)&#160;&#160;&#160;&#160;&#160;&#160;PANDA-ETH LP (128.55% APR)&#160;&#160;&#160;&#160;&#160;&#160;PANDA-USDT LP (97.32% APR)&#160;&#160;&#160;&#160;&#160;&#160;SOL-USDC LP (84.21% APR)&#160;&#160;&#160;&#160;&#160;&#160;BSW-BNB LP (182.869% APR)&#160;&#160;&#160;&#160;&#160;&#160;GM-BNB LP (162.915% APR)&#160;&#160;&#160;&#160;&#160;&#160;AOG-BUSD LP (150.437% APR)&#160;&#160;&#160;&#160;&#160;&#160;PANDA-ETH LP (128.55% APR)
+                        <animate attributeName="startOffset" from="0%" to="-100%" dur="40s" repeatCount="indefinite"/>
+                    </textPath>
+                </text>
+            </svg>
+        </div>
+    </main>
+
+    <!-- ===== SECTION 2 — What is CryptoPanda ===== -->
+    <section class="about-section" id="about">
+        <!-- Floating triangle decorations — different positions from hero -->
+        <div class="about-triangle about-triangle--1">
+            <img src="assets/images/triangle-green.webp" alt="" loading="lazy">
+        </div>
+        <div class="about-triangle about-triangle--2">
+            <img src="assets/images/triangle-green.webp" alt="" loading="lazy">
+        </div>
+        <div class="about-inner">
+            <!-- Left — text content -->
+            <div class="about-text">
+                <p class="about-label">What is</p>
+                <h2 class="about-heading">CryptoPanda?</h2>
+                <p class="about-desc">
+                    CryptoPanda is a peer-to-peer exchange platform that lets you convert your local currency into USDT and other cryptocurrencies — instantly, with <strong>zero platform fees</strong>. No banks, no brokers. Just you, a verified trader, and escrow-protected settlement in under 30 minutes. Trusted by global users. <strong>Secured by Fireblocks</strong>.
+                </p>
+                <hr class="about-divider">
+                <a href="#learn" class="btn btn--primary">Launch app</a>
+            </div>
+
+            <!-- Right — Fiat → Crypto Converter + Panda -->
+            <div class="about-right">
+                <div class="converter" id="converter">
+                    <h3 class="converter-title">Convert to Crypto</h3>
+
+                    <!-- Fiat section -->
+                    <div class="conv-field" id="fiatField">
+                        <div class="conv-field-label">Fiat Currency</div>
+                        <div class="conv-field-body">
+                            <div class="conv-select-wrap">
+                                <button class="conv-select-btn" id="fiatSelectBtn" type="button">
+                                    <span class="conv-select-icon" id="fiatIcon" style="background:#2e7d32">$</span>
+                                    <span id="fiatName">USD</span>
+                                    <svg class="conv-select-chevron" viewBox="0 0 10 10" fill="none"><path d="M2.5 4L5 6.5L7.5 4" stroke="currentColor" stroke-width="1.5"/></svg>
+                                </button>
+                                <div class="conv-dropdown" id="fiatDropdown"></div>
+                            </div>
+                            <div>
+                                <input class="conv-amount" id="fiatAmount" type="text" placeholder="0.00" inputmode="decimal" autocomplete="off">
+                                <div class="conv-amount-sub" id="fiatSub"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Arrow divider -->
+                    <div class="conv-arrow">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 5v14"/>
+                            <path d="M19 12l-7 7-7-7"/>
+                        </svg>
+                    </div>
+
+                    <!-- Crypto section -->
+                    <div class="conv-field" id="cryptoField">
+                        <div class="conv-field-label">Cryptocurrency</div>
+                        <div class="conv-field-body">
+                            <div class="conv-select-wrap">
+                                <button class="conv-select-btn" id="cryptoSelectBtn" type="button">
+                                    <span class="conv-select-icon" id="cryptoIcon" style="background:#f7931a"><img src="https://assets.coingecko.com/coins/images/1/small/bitcoin.png" alt="BTC"></span>
+                                    <span id="cryptoName">BTC</span>
+                                    <svg class="conv-select-chevron" viewBox="0 0 10 10" fill="none"><path d="M2.5 4L5 6.5L7.5 4" stroke="currentColor" stroke-width="1.5"/></svg>
+                                </button>
+                                <div class="conv-dropdown" id="cryptoDropdown"></div>
+                            </div>
+                            <div>
+                                <input class="conv-amount" id="cryptoAmount" type="text" placeholder="0.00" readonly>
+                                <div class="conv-amount-sub" id="cryptoSub"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rate display -->
+                    <div class="conv-rate" id="convRate"></div>
+
+                    <!-- Convert button -->
+                    <button class="conv-btn" type="button">Convert Now</button>
+                </div>
+            </div>
+            <div class="about-panda">
+                <video autoplay loop muted playsinline disablepictureinpicture disableRemotePlayback x-webkit-airplay="deny" controlslist="nodownload nofullscreen noremoteplayback">
+                    <source src="assets/videos/Coinv2-transparent.mov" type='video/mp4; codecs="hvc1"'>
+                    <source src="assets/videos/Coinv2-transparent.webm?v=7" type="video/webm">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 3 — Get Started ===== -->
+    <section class="get-started-section" id="get-started">
+        <div class="gs-triangle gs-triangle--1">
+            <img src="assets/images/triangle-green.webp" alt="" loading="lazy">
+        </div>
+        <div class="gs-triangle gs-triangle--2">
+            <img src="assets/images/triangle-green.webp" alt="" loading="lazy">
+        </div>
+        <div class="get-started-inner">
+            <div class="gs-header">
+                <h2 class="gs-heading">Get started.</h2>
+                <p class="gs-subtitle">Use CryptoPanda to buy, sell, and bridge digital assets with a simple and secure experience.</p>
+            </div>
+            <div class="gs-grid">
+                <!-- Featured card on top -->
+                <div class="gs-row gs-row--featured">
+                    <div class="gs-card gs-card--featured">
+                        <img class="gs-card-img" src="assets/images/get-started/trading-card.svg" alt="Start Trading" loading="lazy">
+                        <div class="gs-card-overlay"></div>
+                        <div class="gs-featured-content">
+                            <h3 class="gs-featured-title">Start Lending</h3>
+                            <p class="gs-featured-desc">Swap, bridge, and earn across multiple chains — fast with low fees.</p>
+                            <a href="#" class="btn btn--primary gs-featured-cta">Launch App</a>
+                        </div>
+                        <div class="gs-featured-coin">
+                            <video autoplay loop muted playsinline disablepictureinpicture disableRemotePlayback x-webkit-airplay="deny" controlslist="nodownload nofullscreen noremoteplayback">
+                                <source src="assets/videos/Coinv1-transparent.mov" type='video/mp4; codecs="hvc1"'>
+                                <source src="assets/videos/Coinv1-transparent.webm?v=7" type="video/webm">
+                            </video>
+                        </div>
+                    </div>
+                </div>
+                <!-- 3 Step cards below -->
+                <div class="gs-row">
+                    <a href="signup.html" class="gs-card" tabindex="0">
+                        <img class="gs-card-img" src="assets/images/get-started/signup-card.svg" alt="Sign Up" loading="lazy">
+                        <div class="gs-card-overlay"></div>
+                        <div class="gs-card-content">
+                            <div class="gs-card-info">
+                                <h3 class="gs-card-title">Sign Up</h3>
+                                <p class="gs-card-desc">Create your account & verify your identity.</p>
+                            </div>
+                            <span class="gs-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                        </div>
+                    </a>
+                    <a href="#" class="gs-card" tabindex="0">
+                        <img class="gs-card-img" src="assets/images/get-started/choose-card.svg" alt="Choose" loading="lazy">
+                        <div class="gs-card-overlay"></div>
+                        <div class="gs-card-content">
+                            <div class="gs-card-info">
+                                <h3 class="gs-card-title">Select</h3>
+                                <p class="gs-card-desc">Pick your crypto asset & set the amount.</p>
+                            </div>
+                            <span class="gs-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                        </div>
+                    </a>
+                    <a href="#" class="gs-card" tabindex="0">
+                        <img class="gs-card-img" src="assets/images/get-started/receive-card.svg" alt="Receive" loading="lazy">
+                        <div class="gs-card-overlay"></div>
+                        <div class="gs-card-content">
+                            <div class="gs-card-info">
+                                <h3 class="gs-card-title">Receive</h3>
+                                <p class="gs-card-desc">Done in about 30 minutes.</p>
+                            </div>
+                            <span class="gs-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 4 — Why CryptoPanda (Features Carousel) ===== -->
+    <section class="features-section" id="features">
+        <div class="section-tri section-tri--a"><img src="assets/images/triangle-green.webp" alt="" loading="lazy"></div>
+        <div class="section-tri section-tri--b"><img src="assets/images/triangle-green.webp" alt="" loading="lazy"></div>
+        <span class="features-sparkle features-sparkle--1"></span>
+        <span class="features-sparkle features-sparkle--2"></span>
+        <span class="features-sparkle features-sparkle--3"></span>
+        <span class="features-sparkle features-sparkle--4"></span>
+        <span class="features-sparkle features-sparkle--5"></span>
+        <span class="features-sparkle features-sparkle--6"></span>
+        <div class="features-inner">
+            <div class="features-header">
+                <h2 class="features-heading">Why CryptoPanda?</h2>
+                <p class="features-subtitle">CryptoPanda gives you a simpler, safer, and more flexible way to buy, sell, and manage crypto across multiple chains.</p>
+            </div>
+            <div class="features-carousel">
+                <button class="features-arrow features-arrow--left" id="featuresArrowLeft" aria-label="Previous feature">
+                    <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                <button class="features-arrow features-arrow--right" id="featuresArrowRight" aria-label="Next feature">
+                    <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+                </button>
+                <div class="features-track" id="featuresTrack">
+                    <div class="feature-card" data-pos="left">
+                        <div class="feature-card-img-wrap">
+                            <img class="feature-card-bg" src="assets/images/features/feat-bg.webp" alt="" loading="lazy">
+                            <img class="feature-card-icon" src="assets/images/features/feat-zero-fee.webp?v=7" alt="Zero Fee" loading="lazy">
+                        </div>
+                        <div class="feature-card-body">
+                            <h3 class="feature-card-title">Zero Fees</h3>
+                            <p class="feature-card-desc">Zero platform fees on every trade. No hidden costs.</p>
+                        </div>
+                    </div>
+                    <div class="feature-card" data-pos="center">
+                        <div class="feature-card-img-wrap">
+                            <img class="feature-card-bg" src="assets/images/features/feat-bg.webp" alt="" loading="lazy">
+                            <img class="feature-card-icon" src="assets/images/features/feat-global-p2p.webp?v=7" alt="Global P2P" loading="lazy">
+                        </div>
+                        <div class="feature-card-body">
+                            <h3 class="feature-card-title">Global P2P</h3>
+                            <p class="feature-card-desc">No banks, no middlemen. Peer-to-peer trading worldwide.</p>
+                        </div>
+                    </div>
+                    <div class="feature-card" data-pos="right">
+                        <div class="feature-card-img-wrap">
+                            <img class="feature-card-bg" src="assets/images/features/feat-bg.webp" alt="" loading="lazy">
+                            <img class="feature-card-icon" src="assets/images/features/feat-30min.webp?v=7" alt="30 Minutes" loading="lazy">
+                        </div>
+                        <div class="feature-card-body">
+                            <h3 class="feature-card-title">30 Minutes</h3>
+                            <p class="feature-card-desc">98.2% of conversions complete within 30 minutes.</p>
+                        </div>
+                    </div>
+                    <div class="feature-card" data-pos="far-right">
+                        <div class="feature-card-img-wrap">
+                            <img class="feature-card-bg" src="assets/images/features/feat-bg.webp" alt="" loading="lazy">
+                            <img class="feature-card-icon" src="assets/images/features/feat-self-custody.webp?v=7" alt="Self-Custody" loading="lazy">
+                        </div>
+                        <div class="feature-card-body">
+                            <h3 class="feature-card-title">Self-Custody</h3>
+                            <p class="feature-card-desc">We never hold your assets. Your keys, your crypto.</p>
+                        </div>
+                    </div>
+                    <div class="feature-card" data-pos="hidden">
+                        <div class="feature-card-img-wrap">
+                            <img class="feature-card-bg" src="assets/images/features/feat-bg.webp" alt="" loading="lazy">
+                            <img class="feature-card-icon" src="assets/images/features/feat-travel-rule.webp?v=7" alt="Travel Rule Free" loading="lazy">
+                        </div>
+                        <div class="feature-card-body">
+                            <h3 class="feature-card-title">Travel Rule Free</h3>
+                            <p class="feature-card-desc">Transactions are exempt from FATF travel rules. Privacy-first by design.</p>
+                        </div>
+                    </div>
+                    <div class="feature-card" data-pos="far-left">
+                        <div class="feature-card-img-wrap">
+                            <img class="feature-card-bg" src="assets/images/features/feat-bg.webp" alt="" loading="lazy">
+                            <img class="feature-card-icon" src="assets/images/features/feat-fireblocks.webp?v=7" alt="Fireblocks" loading="lazy">
+                        </div>
+                        <div class="feature-card-body">
+                            <h3 class="feature-card-title">Fireblocks</h3>
+                            <p class="feature-card-desc">Institutional-grade security. Backed by Fidelity Investments. $7.5B valuation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="features-dots" id="featuresDots">
+                <button class="features-dot active" data-index="0" aria-label="Feature 1"></button>
+                <button class="features-dot" data-index="1" aria-label="Feature 2"></button>
+                <button class="features-dot" data-index="2" aria-label="Feature 3"></button>
+                <button class="features-dot" data-index="3" aria-label="Feature 4"></button>
+                <button class="features-dot" data-index="4" aria-label="Feature 5"></button>
+                <button class="features-dot" data-index="5" aria-label="Feature 6"></button>
+            </div>
+        </div>
+        <div class="features-arc"></div>
+    </section>
+
+    <!-- ===== SECTION 5 — Featured Events ===== -->
+    <section class="campaign-section" id="events">
+        <div class="section-tri section-tri--a"><img src="assets/images/triangle-green.webp" alt="" loading="lazy"></div>
+        <div class="section-tri section-tri--b"><img src="assets/images/triangle-green.webp" alt="" loading="lazy"></div>
+        <div class="campaign-arc"></div>
+        <div class="campaign-inner">
+            <div class="campaign-header">
+                <h2 class="campaign-heading">Campaign</h2>
+                <a href="campaign.html" class="campaign-link">View all campaign →</a>
+            </div>
+            <div class="campaign-grid">
+                <a href="#" class="event-card">
+                    <div class="event-img-wrap">
+                        <img src="assets/images/events/event-hackathon.png" alt="CryptoPanda Hackathon" loading="lazy">
+                        <span class="event-badge event-badge--upcoming">Upcoming</span>
+                    </div>
+                    <div class="event-body">
+                        <div class="event-prize">
+                            <span class="event-prize-icon">🏆</span>
+                            <span class="event-prize-amount">$50,000 USD</span>
+                            <span class="event-prize-label">Prize Pool</span>
+                        </div>
+                        <div class="event-location">Singapore</div>
+                        <h3 class="event-title">CryptoPanda DeFi Hackathon 2026</h3>
+                        <p class="event-date">Apr 12 – Apr 13, 2026 · 48 hours</p>
+                        <span class="event-cta event-cta--grey">View Details</span>
+                    </div>
+                </a>
+                <a href="#" class="event-card">
+                    <div class="event-img-wrap">
+                        <img src="assets/images/events/event-trading.png" alt="Trading Championship" loading="lazy">
+                        <span class="event-badge event-badge--ongoing">Live Now</span>
+                    </div>
+                    <div class="event-body">
+                        <div class="event-prize">
+                            <span class="event-prize-icon">🏆</span>
+                            <span class="event-prize-amount">$25,000 USD</span>
+                            <span class="event-prize-label">Prize Pool</span>
+                        </div>
+                        <div class="event-location">Tokyo</div>
+                        <h3 class="event-title">Panda Trading Championship — Tokyo</h3>
+                        <p class="event-date">Mar 28 – Mar 30, 2026 · 48 hours</p>
+                        <span class="event-cta">Register</span>
+                        <p class="event-closing">Closes in 1 day</p>
+                    </div>
+                </a>
+                <a href="#" class="event-card">
+                    <div class="event-img-wrap">
+                        <img src="assets/images/events/event-meetup.png" alt="Web3 Summit" loading="lazy">
+                        <span class="event-badge event-badge--past">Ended</span>
+                    </div>
+                    <div class="event-body">
+                        <div class="event-prize">
+                            <span class="event-prize-icon">🏆</span>
+                            <span class="event-prize-amount">$100,000 USD</span>
+                            <span class="event-prize-label">Prize Pool</span>
+                        </div>
+                        <div class="event-location">Dubai</div>
+                        <h3 class="event-title">CryptoPanda Web3 Summit Dubai</h3>
+                        <p class="event-date">Mar 15 – Mar 17, 2026 · 72 hours</p>
+                        <span class="event-cta event-cta--grey">View Details</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 6 — FAQ ===== -->
+    <section class="faq-section" id="faq">
+        <div class="section-tri section-tri--a"><img src="assets/images/triangle-green.webp" alt="" loading="lazy"></div>
+        <div class="section-tri section-tri--b"><img src="assets/images/triangle-green.webp" alt="" loading="lazy"></div>
+        <div class="faq-inner">
+            <div class="faq-header">
+                <h2 class="faq-heading">Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-tabs">
+                <button class="faq-tab active" data-tab="general">General</button>
+                <button class="faq-tab" data-tab="collateral">Collateral</button>
+                <button class="faq-tab" data-tab="process">Process & Terms</button>
+                <button class="faq-tab" data-tab="security">Security</button>
+            </div>
+            <div class="faq-panels">
+                <div class="faq-panel active" data-panel="general">
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false"><span>What is CryptoPanda?</span><svg class="faq-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                        <div class="faq-answer"><p>CryptoPanda is a peer-to-peer exchange platform that lets you convert local currency into USDT and other crypto assets. All transactions are escrow-protected and secured by Fireblocks.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false"><span>Who can use CryptoPanda?</span><svg class="faq-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                        <div class="faq-answer"><p>Anyone worldwide who can complete KYC verification is eligible to use CryptoPanda's services.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false"><span>Are there any fees?</span><svg class="faq-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                        <div class="faq-answer"><p>CryptoPanda charges zero platform fees on all trades. No hidden costs.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false"><span>How do I get started?</span><svg class="faq-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                        <div class="faq-answer"><p>Sign up for an account, complete KYC verification, and start trading immediately.</p></div>
+                    </div>
+                </div>
+                <div class="faq-panel" data-panel="collateral">
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false"><span>Which crypto assets can be used as collateral?</span><svg class="faq-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                        <div class="faq-answer"><p>Major crypto assets such as BTC, ETH, and USDT may be supported depending on valuation.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false"><span>What happens if collateral value drops?</span><svg class="faq-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                        <div class="faq-answer"><p>In certain market conditions, additional collateral may be required to maintain the loan-to-value ratio.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false"><span>Do I retain ownership of my assets?</span><svg class="faq-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                        <div class="faq-answer"><p>Assets are held in secure custody during the loan period. Once the loan is repaid, collateral is returned in full.</p></div>
+                    </div>
+                </div>
+                <div class="faq-panel" data-panel="process">
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false"><span>How long does the process take?</span><svg class="faq-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                        <div class="faq-answer"><p>The process typically takes 1–3 business days, depending on document verification and collateral assessment.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false"><span>Can I repay early?</span><svg class="faq-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                        <div class="faq-answer"><p>Early repayment options are available depending on the loan structure. Contact us for terms specific to your agreement.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false"><span>How are funds disbursed?</span><svg class="faq-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                        <div class="faq-answer"><p>After approval, funds are disbursed via bank transfer or stablecoin, depending on your preference and agreed loan structure.</p></div>
+                    </div>
+                </div>
+                <div class="faq-panel" data-panel="security">
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false"><span>How are my assets protected?</span><svg class="faq-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                        <div class="faq-answer"><p>All assets are managed through Fireblocks' institutional-grade custody infrastructure with multi-sig authentication and segregated wallets.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false"><span>What is Fireblocks custody?</span><svg class="faq-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                        <div class="faq-answer"><p>Fireblocks is a leading digital asset custody platform trusted by financial institutions worldwide, providing enterprise-grade security through MPC technology and hardware isolation.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false"><span>Can I monitor my collateral in real-time?</span><svg class="faq-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                        <div class="faq-answer"><p>Yes. CryptoPanda provides transparent reporting and real-time monitoring so you can always check your collateral status and loan position.</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FINAL CTA SECTION ===== -->
+    <section class="final-cta-section" id="contact">
+        <div class="section-tri section-tri--a"><img src="assets/images/triangle-green.webp" alt="" loading="lazy"></div>
+        <div class="section-tri section-tri--b"><img src="assets/images/triangle-green.webp" alt="" loading="lazy"></div>
+        <div class="final-cta-banner">
+            <div class="final-cta-panda">
+                <video autoplay loop muted playsinline disablepictureinpicture disableRemotePlayback x-webkit-airplay="deny" controlslist="nodownload nofullscreen noremoteplayback">
+                    <source src="assets/videos/Happy-transparent.mov" type='video/mp4; codecs="hvc1"'>
+                    <source src="assets/videos/Happy-transparent.webm?v=7" type="video/webm">
+                </video>
+            </div>
+            <div class="final-cta-content">
+                <h2 class="final-cta-title">Start trading crypto<br>with <strong>CryptoPanda</strong></h2>
+                <div class="final-cta-form">
+                    <input type="email" class="final-cta-input" placeholder="Enter your email" aria-label="Enter your email">
+                    <button class="final-cta-btn" type="button">
+                        Contact
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="partners-strip">
+            <p class="partners-label">Trusted Partners</p>
+            <div class="partners-row">
+                <a href="https://www.fireblocks.com" target="_blank" rel="noopener" aria-label="Fireblocks">
+                    <svg class="partner-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="14" fill="#1A2148"/><path d="M43.6867 45.3333H20.3133C17.7333 45.3333 16.1333 42.5333 17.44 40.3133L29.18 20.32C30.4733 18.12 33.6533 18.1267 34.9333 20.3333L46.5667 40.3267C47.86 42.5467 46.2533 45.3333 43.6867 45.3333Z" fill="#fff"/></svg>
+                    <span class="partner-text-logo">Fireblocks</span>
+                </a>
+                <a href="https://metamask.io" target="_blank" rel="noopener" aria-label="MetaMask">
+                    <svg class="partner-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 318.6 318.6"><style>.mm1,.mm6{fill:#e4761b;stroke:#e4761b;stroke-linecap:round;stroke-linejoin:round}.mm6{fill:#f6851b;stroke:#f6851b}</style><path fill="#e2761b" stroke="#e2761b" stroke-linecap="round" stroke-linejoin="round" d="m274.1 35.5-99.5 73.9L193 65.8z"/><path d="m44.4 35.5 98.7 74.6-17.5-44.3zm193.9 171.3-26.5 40.6 56.7 15.6 16.3-55.3zm-204.4.9L50.1 263l56.7-15.6-26.5-40.6z" class="mm1"/><path d="m103.6 138.2-15.8 23.9 56.3 2.5-2-60.5zm111.3 0-39-34.8-1.3 61.2 56.2-2.5zM106.8 247.4l33.8-16.5-29.2-22.8zm71.1-16.5 33.9 16.5-4.7-39.3z" class="mm1"/><path fill="#d7c1b3" stroke="#d7c1b3" stroke-linecap="round" stroke-linejoin="round" d="m211.8 247.4-33.9-16.5 2.7 22.1-.3 9.3zm-105 0 31.5 14.9-.2-9.3 2.5-22.1z"/><path fill="#233447" stroke="#233447" stroke-linecap="round" stroke-linejoin="round" d="m138.8 193.5-28.2-8.3 19.9-9.1zm40.9 0 8.3-17.4 20 9.1z"/><path fill="#cd6116" stroke="#cd6116" stroke-linecap="round" stroke-linejoin="round" d="m106.8 247.4 4.8-40.6-31.3.9zM207 206.8l4.8 40.6 26.5-39.7zm23.8-44.7-56.2 2.5 5.2 28.9 8.3-17.4 20 9.1zm-120.2 23.1 20-9.1 8.2 17.4 5.3-28.9-56.3-2.5z"/><path fill="#e4751f" stroke="#e4751f" stroke-linecap="round" stroke-linejoin="round" d="m87.8 162.1 23.6 46-.8-22.9zm120.3 23.1-1 22.9 23.7-46zm-64-20.6-5.3 28.9 6.6 34.1 1.5-44.9zm30.5 0-2.7 18 1.2 45 6.7-34.1z"/><path d="m179.8 193.5-6.7 34.1 4.8 3.3 29.2-22.8 1-22.9zm-69.2-8.3.8 22.9 29.2 22.8 4.8-3.3-6.6-34.1z" class="mm6"/><path fill="#c0ad9e" stroke="#c0ad9e" stroke-linecap="round" stroke-linejoin="round" d="m180.3 262.3.3-9.3-2.5-2.2h-37.7l-2.3 2.2.2 9.3-31.5-14.9 11 9 22.3 15.5h38.3l22.4-15.5 11-9z"/><path fill="#161616" stroke="#161616" stroke-linecap="round" stroke-linejoin="round" d="m177.9 230.9-4.8-3.3h-27.7l-4.8 3.3-2.5 22.1 2.3-2.2h37.7l2.5 2.2z"/><path fill="#763d16" stroke="#763d16" stroke-linecap="round" stroke-linejoin="round" d="m278.3 114.2 8.5-40.8-12.7-37.9-96.2 71.4 37 31.3 52.3 15.3 11.6-13.5-5-3.6 8-7.3-6.2-4.8 8-6.1zM31.8 73.4l8.5 40.8-5.4 4 8 6.1-6.1 4.8 8 7.3-5 3.6 11.5 13.5 52.3-15.3 37-31.3-96.2-71.4z"/><path d="m267.2 153.5-52.3-15.3 15.9 23.9-23.7 46 31.2-.4h46.5zm-163.6-15.3-52.3 15.3-17.4 54.2h46.4l31.1.4-23.6-46zm71 26.4 3.3-57.7 15.2-41.1h-67.5l15 41.1 3.5 57.7 1.2 18.2.1 44.8h27.7l.2-44.8z" class="mm6"/></svg>
+                    <span class="partner-text-logo">MetaMask</span>
+                </a>
+                <a href="https://izakaya.tech" target="_blank" rel="noopener" aria-label="IZAKA-YA">
+                    <img class="partner-icon" src="assets/images/izakaya-logo.webp" alt="IZAKA-YA">
+                    <span class="partner-text-logo">IZAKA-YA</span>
+                </a>
+                <a href="https://sumsub.com" target="_blank" rel="noopener" aria-label="Sumsub">
+                    <svg class="partner-icon" viewBox="0 0 126 126" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="126" height="126" rx="16" fill="#001133"/><path fill-rule="evenodd" clip-rule="evenodd" d="M27.8 71.61c0 .6.484 1.09 1.08 1.09h10.64c.596 0 1.08-.488 1.08-1.09v-5.376h5.32c.596 0 1.08-.403 1.08-1.005v-4.37c0-.602-.484-1.09-1.08-1.09H28.88c-.596 0-1.08.488-1.08 1.09v10.752zM27.8 47.925c0-.603-.484-1.09-1.08-1.09H16.08c-.596 0-1.08.487-1.08 1.09v10.751c0 .603.484 1.09 1.08 1.09h4.233c.596 0 1.087-.487 1.087-1.09V53.3h5.32c.596 0 1.08-.408 1.08-1.01v-4.365zM34.2 86.726c0-.602-.486-1.09-1.082-1.09h-4.242c-.596 0-1.076.488-1.076 1.09v4.27c0 .602.48 1.105 1.076 1.105h4.242c.596 0 1.082-.503 1.082-1.105v-4.27zM109.92 46.834H99.28c-.596 0-1.08.488-1.08 1.09v4.285c0 .603.484 1.09 1.08 1.09H104.6v5.377c0 .602.484 1.09 1.08 1.09h4.24c.596 0 1.08-.488 1.08-1.09V47.924c0-.602-.484-1.09-1.08-1.09zM97.12 59.768H80.08c-.596 0-1.08.488-1.08 1.09v4.285c0 .602.484 1.09 1.08 1.09h5.32v5.377c0 .602.365 1.09.961 1.09h10.76c.596 0 1.08-.488 1.08-1.09V60.858c0-.602-.484-1.09-1.08-1.09zM90.72 92.1H85.4v-5.338c0-.602-.603-1.128-1.199-1.128H79v-11.84c0-.603-.592-1.09-1.188-1.09H72.6V60.96c0-.603-.58-1.193-1.177-1.193H54.417c-.596 0-1.017.59-1.017 1.193V72.7h-5.372c-.596 0-1.028.558-1.028 1.16v11.774h-5.36c-.597 0-1.04.527-1.04 1.129v5.338h-5.349c-.596 0-1.051.51-1.051 1.112v4.27c0 .602.455 1.085 1.051 1.085h10.618c.596 0 1.131-.483 1.131-1.085V92.1h5.32c.596 0 1.08-.466 1.08-1.068V79.168H72.6v11.843c0 .602.387 1.09.983 1.09H79v5.376c0 .603.376 1.09.972 1.09h10.748c.596 0 1.08-.487 1.08-1.09v-4.27c0-.602-.484-1.107-1.08-1.107zM97.109 85.636H92.88c-.596 0-1.08.488-1.08 1.09v4.284c0 .602.484 1.091 1.08 1.091h4.229c.596 0 1.091-.489 1.091-1.091v-4.284c0-.602-.495-1.09-1.091-1.09z" fill="#fff"/><path fill-rule="evenodd" clip-rule="evenodd" d="M41.68 46.833h42.64c.596 0 1.08-.385 1.08-.987v-4.388c0-.603-.484-1.091-1.08-1.091H79V34.99c0-.603-.484-1.091-1.08-1.091l-5.32.001V28.523c0-.603-.484-1.091-1.08-1.091l-17.04-.001c-.596 0-1.08.489-1.08 1.091V33.9h-5.32c-.596 0-1.08.488-1.08 1.09v5.377h-5.32c-.597 0-1.08.488-1.08 1.09v4.388c0 .602.483.987 1.08.987z" fill="#1BEDBA"/></svg>
+                    <span class="partner-text-logo">Sumsub</span>
+                </a>
+                <a href="https://bittimes.net" target="_blank" rel="noopener" aria-label="BITTIMES">
+                    <img class="partner-icon-wide partner-logo-dark-text" src="assets/images/bittimes-logo.webp" alt="BITTIMES">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo-link">
+                        <img src="assets/images/logo-icon.svg" alt="" class="footer-logo-icon">
+                        <span class="footer-logo-text">CryptoPanda</span>
+                    </a>
+                    <p class="footer-brand-desc">A peer-to-peer exchange platform — convert local currency into USDT and crypto instantly, with zero platform fees.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                        <a href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+                        <a href="#" aria-label="Discord"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg></a>
+                        <a href="#" aria-label="Medium"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg></a>
+                    </div>
+                </div>
+                <nav class="footer-nav">
+                    <div class="footer-nav-group">
+                        <h4 class="footer-nav-title">Platform</h4>
+                        <ul>
+                            <li><a href="index.html#bridgeCalc">Bridge</a></li>
+                            <li><a href="index.html#get-started">Trade</a></li>
+                            <li><a href="index.html#features">Earn</a></li>
+                            <li><a href="index.html#faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-group">
+                        <h4 class="footer-nav-title">Learn</h4>
+                        <ul>
+                            <li><a href="/how-to">How-to Guides</a></li>
+                            <li><a href="/about">About CryptoPanda</a></li>
+                            <li><a href="news.html">News & Events</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-group">
+                        <h4 class="footer-nav-title">Legal</h4>
+                        <ul>
+                            <li><a href="/privacy">Privacy Policy</a></li>
+                            <li><a href="/cookie">Cookie Policy</a></li>
+                            <li><a href="/terms">Terms of Service</a></li>
+                            <li><a href="/contact">Contact</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <a href="/privacy">Privacy Policy</a>
+                    <a href="/cookie">Cookie Policy</a>
+                    <a href="/terms">Terms</a>
+                </div>
+                <p class="footer-copy">&copy; 2026 CryptoPanda DAO. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js?v=7"></script>
+</body>
+</html>
